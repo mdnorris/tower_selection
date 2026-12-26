@@ -16,7 +16,6 @@ tips_df['tip_percentage'] = tips_df['tip'] / tips_df['total_bill'] * 100
 print(tips_df.groupby('size').tip_percentage.mean())
 init_time = timeit.default_timer()
 init_time_2 = timeit.default_timer()
-fasdafsd
 # SECTION 1: DATA INPUTS
 sites = pd.read_csv("site_daily_small.csv", delimiter=",")
 hr_sites = pd.read_csv("bin_hourly.csv", delimiter=",")
