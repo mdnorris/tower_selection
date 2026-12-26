@@ -17,6 +17,11 @@ Site selection for LTE network buildout. The code decides which candidate sites 
 | `site_selection.py` | pandas and NumPy version of the selection algorithm |
 | `ssa_rapids.ipynb` | Experiment moving data loading and joins to the GPU with RAPIDS cuDF |
 
+## Related work
+
+- [Site_Planning](https://github.com/mdnorris/Site_Planning): the fuller version, with county segments and more than one site type
+- [RF_Analysis](https://github.com/mdnorris/RF_Analysis): earlier development versions
+
 ## Status
 
 This is archived research code from 2020. The input files (`site_daily_small.csv`, `bin_hourly.csv`, `npv.csv` and `lte_assumptions.csv`) are not included, so it does not run as is. It is shared to show the method.
